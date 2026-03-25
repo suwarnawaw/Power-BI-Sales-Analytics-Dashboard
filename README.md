@@ -78,10 +78,13 @@ This structure improves query performance, scalability, and maintainability.
 📸 Dashboard Preview
   Sales Performance Dashboard
       Provides a high-level overview of revenue, regional performance, and category contribution.
+      https://github.com/suwarnawaw/Power-BI-Sales-Analytics-Dashboard/blob/main/Sales%20Insight%20Report1.png
   Order Details Dashboard
       Deep dive into shipment trends, order status distribution, and product-level analysis.
+      https://github.com/suwarnawaw/Power-BI-Sales-Analytics-Dashboard/blob/main/Sales%20Insight%20Report_Order%20details.png
   Salesperson Dashboard
       Tracks individual performance with dynamic Top N ranking and KPI comparisons.
+      https://github.com/suwarnawaw/Power-BI-Sales-Analytics-Dashboard/blob/main/Sales%20Insight%20Report_SalesPerson.png
 
 📈 Business Value
 This dashboard enables businesses to:
