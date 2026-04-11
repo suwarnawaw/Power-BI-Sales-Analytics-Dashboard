@@ -76,16 +76,19 @@ This structure improves query performance, scalability, and maintainability.
       Boxes per Shipment =   DIVIDE([Total Boxes], [Shipments Count])
 
 📸 Dashboard Preview
-  Sales Performance Dashboard
+Sales Performance Dashboard
       Provides a high-level overview of revenue, regional performance, and category contribution.
-      https://github.com/suwarnawaw/Power-BI-Sales-Analytics-Dashboard/blob/main/Sales%20Insight%20Report1.png
-  Order Details Dashboard
-      Deep dive into shipment trends, order status distribution, and product-level analysis.
-      https://github.com/suwarnawaw/Power-BI-Sales-Analytics-Dashboard/blob/main/Sales%20Insight%20Report_Order%20details.png
-  Salesperson Dashboard
-      Tracks individual performance with dynamic Top N ranking and KPI comparisons.
-      https://github.com/suwarnawaw/Power-BI-Sales-Analytics-Dashboard/blob/main/Sales%20Insight%20Report_SalesPerson.png
+      <img width="1487" height="781" alt="Sales Insight Report1" src="https://github.com/user-attachments/assets/31b45e6e-4b50-4369-bb98-03c499e2373a" />
 
+Order Details Dashboard
+      Deep dive into shipment trends, order status distribution, and product-level analysis.
+      <img width="1466" height="777" alt="Sales Insight Report_Order details" src="https://github.com/user-attachments/assets/b938d3d5-dacd-49d9-bcd1-87037f82296a" />
+
+Salesperson Dashboard
+      Tracks individual performance with dynamic Top N ranking and KPI comparisons.
+      <img width="1470" height="793" alt="Sales Insight Report_SalesPerson" src="https://github.com/user-attachments/assets/8e209ea4-fbe9-4e74-b72b-a404064bb0fc" />
+
+  
 📈 Business Value
 This dashboard enables businesses to:
       Monitor sales growth trends
